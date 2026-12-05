@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Oswald", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #111512;
+    color: #e8e6df;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle tactical grid pattern for canvas surfaces */
+.bg-topo-grid {
+  background-image:
+    linear-gradient(to right, rgba(201, 154, 46, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(201, 154, 46, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Custom scrollbar for dossier log */
+.dossier-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.dossier-scroll::-webkit-scrollbar-track {
+  background: rgba(26, 30, 27, 0.08);
+}
+
+.dossier-scroll::-webkit-scrollbar-thumb {
+  background: rgba(95, 107, 94, 0.45);
+  border-radius: 3px;
+}
+
+.dossier-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(95, 107, 94, 0.7);
+}
+
+@keyframes stampSlam {
+  0% {
+    opacity: 0;
+    transform: scale(2.15) rotate(-14deg);
+  }
+  65% {
+    opacity: 0.96;
+    transform: scale(0.92) rotate(-6deg);
+  }
+  100% {
+    opacity: 0.92;
+    transform: scale(1) rotate(-7deg);
+  }
+}
+
+@keyframes telegramReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-stamp-slam {
+  animation: stampSlam 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-telegram-reveal {
+  animation: telegramReveal 0.24s ease-out forwards;
+}
+
+.tactical-film-grain {
+  background-image: radial-gradient(rgba(234, 229, 217, 0.08) 0.65px, transparent 0.65px);
+  background-size: 3px 3px;
+  opacity: 0.22;
+}

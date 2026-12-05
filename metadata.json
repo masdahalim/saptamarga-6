@@ -1,0 +1,6 @@
+{
+  "name": "Saptamarga: Jejak Prajurit TNI",
+  "description": "Simulator kehidupan prajurit Tentara Nasional Indonesia dari usia 0 tahun hingga pensiun, lengkap dengan latihan fisik interaktif, kenaikan pangkat, dan regenerasi dinasti keturunan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
